@@ -1,0 +1,72 @@
+[
+  {
+    "path": "scservo_sdk/__init__.py",
+    "sha256": "94283d57211e2359280794ba1748524339c537d4230d12471e4094566bd89087",
+    "bytes": 216
+  },
+  {
+    "path": "scservo_sdk/group_sync_read.py",
+    "sha256": "5584b160deb8b6b5f3572e06d02a68b00f6c802388937df986a0e272fa23080a",
+    "bytes": 5199
+  },
+  {
+    "path": "scservo_sdk/group_sync_write.py",
+    "sha256": "a4e4b0644e8c8200238a891a1e2793b902b9011b34b7308261bc30bf84739eee",
+    "bytes": 1909
+  },
+  {
+    "path": "scservo_sdk/hls.py",
+    "sha256": "d611c5307c0b856a0bee0a1fafe202bb2ef3bcf1fff340eebbb40393559ebd5b",
+    "bytes": 4098
+  },
+  {
+    "path": "scservo_sdk/port_handler.py",
+    "sha256": "31a5cee6a61bff78f8cc7e48b9153170197d5c376be05626562c66b53a17ee02",
+    "bytes": 3071
+  },
+  {
+    "path": "scservo_sdk/protocol_packet_handler.py",
+    "sha256": "60ac1bbb56ff94b2ae26ed26746b03da9c9b812459c34488ea6ca12d8919171c",
+    "bytes": 18622
+  },
+  {
+    "path": "scservo_sdk/scscl.py",
+    "sha256": "a918e5d3f64cc512c4a887d92af45b2b8b49c9eb8f099ca2b99bd7e9f0900b23",
+    "bytes": 3783
+  },
+  {
+    "path": "scservo_sdk/scservo_def.py",
+    "sha256": "4d424845867b1211bce22dfc3ad8b2c17023066d9d18526248c0271430f02398",
+    "bytes": 758
+  },
+  {
+    "path": "scservo_sdk/sms_sts.py",
+    "sha256": "5d148d69b5c0211a8354e5ca376802a2bdb301e92cde3faba57bd37d169d4558",
+    "bytes": 4095
+  },
+  {
+    "path": "hls/blink_one_eye.py",
+    "sha256": "fd69f87cbed1f9f67b8319d32bd6cdb42a75dccda1cfd873f7f5ed725cac9d53",
+    "bytes": 17208
+  },
+  {
+    "path": "hls/blink_dual_speed_120_100_20.py",
+    "sha256": "7cf57e58759d445e3b528d4dd66139cb8928601f1d2d099fd67c8e77086a6523",
+    "bytes": 4475
+  },
+  {
+    "path": "hls/blink_dual_speed_2000_800.py",
+    "sha256": "4d2020f2ea52d5705840a7b80c5588d71a7058bd905e7c1655bc1e335c935ef9",
+    "bytes": 3200
+  },
+  {
+    "path": "hls/close_only_dual_speed.py",
+    "sha256": "b7626207ec612cebf128339069a244d43df1a8878f9ecfa9dc3f1759eedaa081",
+    "bytes": 1894
+  },
+  {
+    "path": "LICENSE",
+    "sha256": "79548129370da7abd470cc7085e62629cca9eb930d08f213198701c39ec24431",
+    "bytes": 1064
+  }
+]

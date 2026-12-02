@@ -1,0 +1,24 @@
+--- upstream/scservo_sdk/__init__.py
++++ local/scservo_sdk/__init__.py
+@@ -7,4 +7,3 @@
+ from .sms_sts import *
+ from .scscl import *
+ from .hls import *
+-from .imu import *
+--- upstream/scservo_sdk/port_handler.py
++++ local/scservo_sdk/port_handler.py
+@@ -28,7 +28,7 @@
+         self.is_open = False
+ 
+     def clearPort(self):
+-        self.ser.reset_input_buffer()
++        self.ser.flush()
+ 
+     def setPortName(self, port_name):
+         self.port_name = port_name
+@@ -112,4 +112,4 @@
+         if baudrate in [4800, 9600, 14400, 19200, 38400, 57600, 115200, 128000, 250000, 500000, 1000000]:
+             return baudrate
+         else:
+-            return -1          
++            return -1          

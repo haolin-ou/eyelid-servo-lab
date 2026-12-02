@@ -1,0 +1,13 @@
+{
+  "source_hashes": "pass",
+  "python_files_parsed": 13,
+  "close_open_packet_mapping": "pass",
+  "queue_cleared": "pass",
+  "idle_success": "pass",
+  "communication_error_timeout": "pass",
+  "moving_timeout": "pass",
+  "hardware_opened": false,
+  "scope": "Mock control logic only; no serial protocol or physical performance validation",
+  "verified_at_utc": "2026-11-30T10:13:04.468482+00:00",
+  "python": "3.11.15"
+}
