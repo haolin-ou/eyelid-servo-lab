@@ -1,5 +1,7 @@
 # Eyelid servo experiments
 
+[English README](README.en.md)
+
 Recovered four-servo eyelid control experiments using the [Feetech FTServo Python SDK](https://github.com/ftservo/FTServo_Python). This is control and parameter tuning, not a learned policy.
 
 ## Provenance
